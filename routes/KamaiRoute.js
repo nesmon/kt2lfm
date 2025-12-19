@@ -22,7 +22,12 @@ class KamaiRoute {
             }
 
             try {
-                const url = `${this.auth.kamai.baseUrl}${game}/Single/scores/recent`;
+                let url;
+                if (game === 'iidx') {
+                    url = `${this.auth.kamai.baseUrl}${game}/SP/scores/recent`;
+                } else {
+                    url = `${this.auth.kamai.baseUrl}${game}/Single/scores/recent`;
+                }
                 console.log(url);
 
                 const { data: remoteData } = await axios.get(url);
