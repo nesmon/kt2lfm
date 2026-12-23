@@ -12,5 +12,9 @@
     "kamai": {
         "baseUrl": ""
     },
-    "mythicalAccesCode": ""
+    "waccaSource": "kamai",
+    "mithical": {
+        "baseUrl": "",
+        "accesCode": ""
+    }
 }
